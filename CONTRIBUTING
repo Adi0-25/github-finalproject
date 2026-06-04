@@ -1,0 +1,24 @@
+Contributing to GitHub Final Project
+We love your input! We want to make contributing to this project as easy and transparent as possible.
+
+Getting Started
+Fork the repository
+Clone your fork: git clone https://github.com/your-username/github-final-project.git
+Create a branch for your changes: git checkout -b your-feature-branch
+Making Changes
+Ensure your code follows the project's coding style
+Write clear, descriptive commit messages
+Test your changes before submitting
+Pull Request Process
+Update the README.md with details of changes if needed
+Make sure your code builds and runs correctly
+Submit a pull request with a clear description of what you changed and why
+Reporting Bugs
+Report bugs by opening a new issue. Include:
+
+A clear, descriptive title
+Steps to reproduce the issue
+Expected vs actual behavior
+Screenshots if applicable
+Code of Conduct
+By participating, you agree to uphold this project's Code of Conduct.
